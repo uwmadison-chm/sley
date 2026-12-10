@@ -19,7 +19,7 @@ _It's hard, innit._
 
 Sley provides a strongly-opinionated way to organize your data, in order to make it easy to do these things. It also provides functions to make this easier to do. If you're familiar with [the BIDS standard](https://bids.neuroimaging.io/) and tools such as [MRIQC](https://mriqc.readthedocs.io/en/stable/) from the neuroimaging world, you should feel at home in sley. It's also inspired by [the Psych-DS standard](https://psych-ds.github.io/) though sley is quite a bit more prescriptive. Sley is written in R, and uses Tidyverse libraries and conventions.
 
-### Basic principles for data organization
+## Basic principles for data organization
 
 - Each column contains one thing being measured. Columns might include things like "Question 3 of the Big Five Personality Inventory" or "Which button was pressed in a Stroop task?"
 - Each row contains one measurement. A row might include "Baseline questionnaires for participant 10593" or "Trial 43 of participant 831's Stroop task."
@@ -27,7 +27,7 @@ Sley provides a strongly-opinionated way to organize your data, in order to make
 - Data can (and usually should) be spread across many files; lots of small files are easier to manage than one giant file.
 - sley expects you to format your data to fit its organization, and the organization you've defined for your study's data. It should refuse to import mismatching data rather than trying to guess where things fit. Mistakes in data import lead to mistakes in analysis.
 
-### Things you should (relatively) easily be able to do
+## Things you should (relatively) easily be able to do
 
 - Score questionnaire data, run a factor analysis for all self-report measures, do a group-by-time change for a measurement, and see the text of the single items that are driving the difference.
 - Run quality checks like the ones in R's `careless` package on self-report data
@@ -37,6 +37,10 @@ Sley provides a strongly-opinionated way to organize your data, in order to make
 - Convert raw data into a de-identified dataset with identifying columns dropped and timestamps replaced with time offsets at a specified granularity
 - Feed data to modeling tools, produce figures for publication
 
-### Inspirations
+## Inspirations
 
 As mentioned before, we're drawing on the work of the BIDS and Psych-DS groups; we're also basing this experience gained from our own Scorify and Masterfile packages.
+
+## "Sley?"
+
+A sley (or "reed") is the part of a loom that holds the warp threads in order while weaving. This package aims to do the same for the different threads of your research data. "Reed" sounds too much (eg, identical to) "read" and anyhow: _Sley, queen._
